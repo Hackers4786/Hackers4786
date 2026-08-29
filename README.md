@@ -34,12 +34,17 @@
 ### 📊 Team GitHub Analytics & Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.azurewebsites.net/api?username=Hackers4786&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.azurewebsites.net/api/top-langs/?username=Hackers4786&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" width="48%" />
+  <a href="https://github.com/Hackers4786">
+    <img src="https://github-profile-trophy.vercel.app/?username=Hackers4786&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="Trophies" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hackers4786&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Hackers4786&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hackers4786&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak" />
 </p>
 ---
 
